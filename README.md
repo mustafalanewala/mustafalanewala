@@ -1,8 +1,8 @@
 # Mustafa Lanewala
 
-### Founder & CEO @ Mx Solution · Product Engineer @ Ruby CRM & Beem Cards · AI & Full-Stack Engineer
+### AI & Full-Stack Engineer · Founder & CEO, Mx Solution · Product Engineer, Ruby CRM & Beem Cards
 
-Building **scalable digital products, intelligent AI integrations, and high-performance web architectures.**
+I build software businesses actually run on: CRMs, ERPs, e-commerce platforms and AI agents, shipped end to end from the database to the interface. Through Mx Solution, I turn real business problems into products that get found, convert, and save teams hours every week.
 
 **2,477** contributions in 2026 · **309** active days · **65-day** best streak
 
